@@ -11,7 +11,7 @@ The **Spoiler-Safe Reading Companion** is a multi-agent AI assistant designed fo
 ```text
 spoiler-safe-reader/
 ├── Spoiler_Safe_Reader.ipynb   # Main Google Colab notebook (agents, tools, guardrails, tests)
-├── workflow_diagram.png        # Auto-generated LangGraph workflow diagram
+├── LANGGRAPH WORKFLOW.png.png  # Auto-generated LangGraph workflow diagram
 ├── observability_chart.png     # Execution latency chart across agents
 └── README.md                   # Project documentation
 ```
@@ -45,7 +45,7 @@ spoiler-safe-reader/
 ```
 
 ## Workflow Diagram & Explanation
-![Workflow Diagram](workflow_diagram.png)
+![Workflow Diagram](LANGGRAPH WORKFLOW.png)
 
 1. **Input Guardrails (`validate_input` & `mask_pii`):** Validates query text and chapter bounds (`>= 1`), blocks prompt injection attempts, and masks sensitive PII (`[REDACTED_EMAIL]`, `[REDACTED_PHONE]`).
 2. **Librarian (`planner_node`):** Extracts the normalized book title from the user's natural language query.
