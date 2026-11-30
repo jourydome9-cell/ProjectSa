@@ -45,7 +45,7 @@ spoiler-safe-reader/
 ```
 
 ## Workflow Diagram & Explanation
-![Workflow Diagram](LANGGRAPH WORKFLOW.png)
+<img src="LANGGRAPH%20WORKFLOW.png" alt="Workflow Diagram" width="380">
 
 1. **Input Guardrails (`validate_input` & `mask_pii`):** Validates query text and chapter bounds (`>= 1`), blocks prompt injection attempts, and masks sensitive PII (`[REDACTED_EMAIL]`, `[REDACTED_PHONE]`).
 2. **Librarian (`planner_node`):** Extracts the normalized book title from the user's natural language query.
